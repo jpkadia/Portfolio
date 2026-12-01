@@ -28,7 +28,7 @@
       ]
     },
     {
-      "source": "/(favicon.*|logo192\\.png|logo512\\.png|apple-touch-icon\\.png)",
+      "source": "/(logo192\\.png|logo512\\.png|apple-touch-icon\\.png)",
       "headers": [
         {
           "key": "X-Robots-Tag",
